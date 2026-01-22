@@ -1,0 +1,12 @@
+{
+  "1.24.0": {
+    "x86_64-linux": {
+      "url": "https://desktop-release.q.us-east-1.amazonaws.com/1.24.0/kirocli-x86_64-linux.tar.gz",
+      "sha256": "903bcce4e54a681ed162663249137230c30f96518f5ee3b6eff138fd2377a276"
+    },
+    "aarch64-linux": {
+      "url": "https://desktop-release.q.us-east-1.amazonaws.com/1.24.0/kirocli-aarch64-linux.tar.gz",
+      "sha256": "829acef3892142844f09e36a667cb74cfda7750809aed466d317294a3ceb6072"
+    }
+  }
+}
